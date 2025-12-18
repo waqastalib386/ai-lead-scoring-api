@@ -1,0 +1,11 @@
+age,income,lead_source,time_spent,pages_visited,converted
+22,25000,facebook,120,3,0
+35,60000,google,300,8,1
+29,45000,referral,240,6,1
+40,80000,google,420,10,1
+19,15000,facebook,60,1,0
+50,90000,referral,500,12,1
+27,32000,facebook,180,4,0
+33,70000,google,360,9,1
+45,85000,referral,480,11,1
+23,28000,facebook,90,2,0
