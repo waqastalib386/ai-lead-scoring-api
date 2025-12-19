@@ -1,3 +1,4 @@
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 import pickle
@@ -47,4 +48,6 @@ def predict(data: LeadInput):
         "lead_type": label,
         "score": score
     }
-
+@app.get("/")
+def root():
+    return {"status": "AI Lead Scoring API is running"}
