@@ -55,8 +55,8 @@ def predict(data: LeadInput):
         label = "Cold Lead"
 
     return {
-        "lead_type": label,
-        "score": score
+    "score": score,
+    "lead_category": label
     }
 @app.get("/")
 def root():
